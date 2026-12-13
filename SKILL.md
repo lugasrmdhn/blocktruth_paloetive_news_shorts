@@ -26,7 +26,10 @@
 
 - Use a still photo only when real moving footage truly does not exist after a genuine search, when the photo shows the exact subject, kept brief, and with the reason and search keywords recorded in storyboard.md.
 
-- Dub every video with Considerate Bell, voice id avocado_v2:vg_id_f32, through /opt/hatch/bin/tts with --language id, at one uniform speed near 150 words per minute, and use no atempo or time stretch anywhere in the chain.
+- Dub per channel — the voices are NOT interchangeable (lugas orders, 12–13 Dec 2026):
+  - **BlockTruth = Google Gemini TTS, voice Fenrir**, model gemini-2.5-flash-preview-tts, no temperature, no atempo. Screen every take for tone: the first accepted take of a video is the anchor (rate + median F0); reject and regenerate (max 3 takes per scene) any take drifting outside ±8% rate or ±15% F0 of the anchor.
+  - **Paloetive = Considerate Bell** (system TTS avocado_v2:vg_id_f32) through /opt/hatch/bin/tts with --language id, speed 100, no atempo, loudnorm −16 LUFS. Gemini (Puck) for Paloetive is DORMANT since 13 Dec 2026 — do not use it until lugas orders it back.
+  - Dub at one uniform speed near 150 words per minute across the whole script on both channels.
 
 - Write the narration in everyday conversational Indonesian that is warm and friendly like people talking, keep the facts accurate, and keep the backsound at about 12 dB below the narration.
 
@@ -44,7 +47,15 @@
 
 - Check Studio Content and the slot log before you upload, never upload a duplicate title, and never upload a video the user deleted or stopped.
 
-- Verify the finished published artifact against its production checklist before you report it done, and confirm the voice is Considerate Bell.
+- Verify the finished published artifact against its production checklist before you report it done, and confirm the voice is the channel's locked voice (Fenrir for BlockTruth, Considerate Bell for Paloetive).
+
+## House adaptation — how lugas works
+
+- The project rule files win over this skill wherever they disagree: `~/workspace/blocktruth/YOUTUBE_RULES.md`, `~/workspace/blocktruth/FORMAT.md`, `~/workspace/paloetive/YOUTUBE_RULES.md`, `~/workspace/paloetive/FORMAT.md`. Read them before building; a stale instruction in a job body that contradicts a current rule gets flagged to lugas, not silently followed.
+- Storyboards follow the Chip Jensen standard in `~/workspace/paloetive/STORYBOARD_STANDARD.md` (production-contract header, 5 columns per row) on both channels.
+- Belajar Blockchain (BlockTruth series) is **YouTube only**: lugas deleted its TikTok cross-posts himself on 14 Dec 2026 — never post or re-post any episode to TikTok. Its series voice stays Considerate Bell, identical to the aired episodes.
+- A video lugas ordered deleted is never re-aired in any form, and a marginal gate exception (narration verified whole + subject gate PASS + only a measurement-artefact sub-check failing) is decided by the agent — air it and report the result, never ask permission for the marginal class. Hard defects (cut narration, missing subject, wrong voice/tone, broken music/description) are held absolutely.
+- Report briefly in casual Indonesian; skills used are noted in the package BUILD_NOTE.
 
 ## Available connectors
 
