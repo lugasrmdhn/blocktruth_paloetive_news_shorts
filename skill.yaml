@@ -1,0 +1,26 @@
+name: blocktruth_paloetive_news_shorts
+title: BlockTruth and Paloetive News Shorts Production
+description: Produce a BlockTruth or Paloetive news Short where the named subject is the main visual content, verified on the final file before upload.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The merged youtube_shorts_production skill is the only active YouTube Shorts production skill and no later build cites blocktruth_paloetive_news_shorts.
+    window_days: 14
+  evidence_handles:
+  - b4211af8
+  - 1ff44ffd
+  - 01a267f5
+  - 4dc47a34
+  - 9922388b
+  - 1b0a52b1
+  - 7f4076bf
+  - 01a268e9
+  needs_review: false
+  rationale: 'Retirement half of the consolidation: the merged youtube_shorts_production skill carries this skill''s subject gate and news sourcing for all three channels, and corrects this copy''s stale Considerate Bell voice to the Gemini standard ordered 12 Dec 2026, so this separate copy is superseded.'
+  review_after: 2026-12-26T06:38:00.715532+00:00
+  reviewed_at: 2026-12-12T06:38:00.715532+00:00
+  run_id: sirun_f926cdc772d040ae9b7de1adc9764072
